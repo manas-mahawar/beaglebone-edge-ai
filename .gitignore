@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded by vision/download.py
+/images/
+/models/model.tflite
+/models/labels.txt
+
+# Personal photos, results and test videos
+*.jpg
+*.jpeg
+*.png
+*.avi
+*.mp4
+/test_media/
+/inbox/
+alert.log
+
+# Local working files
+/sim_leds/
+/models_removed*/
+/data/
+/runs/
+/ssd/
+/annotations/
+/photos/
+
+# Keys
+id_*
+*.pem
